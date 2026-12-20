@@ -1,6 +1,10 @@
-# guiauto-dist agent guide
+# lmgui agent guide
 
-Distribution-only repo: Windows x64 builds of guiauto, published as release assets (`guiauto-windows-x64.zip` and `SHA256SUMS`) for lminstall. It contains only `README.md`; no build or tests.
+Distribution-only repo for lmgui (formerly guiauto): the public README and the release builds (`lmgui-*` and the
+old `guiauto-*` archive names, `SHA256SUMS`), copied from the private lmctlhq/lmgui by cloudop's release mirror.
+Closed source: no code here; public use is a free preview. It contains only `README.md` and this file; no build or tests.
 
-- Do not commit binaries or secrets; artifacts go in GitHub releases.
-- Source and design live in the guiauto repo, not here.
+- Do not commit binaries or secrets; artifacts go in GitHub releases (the mirror publishes them; do not upload by hand).
+- The old names (guiauto, lmctl-ai/guiauto-dist, guiauto-* assets) keep working until the owner retires them: do not
+  remove them from the README.
+- No force-push. Docs-only commits carry `[skip ci]`.
