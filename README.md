@@ -4,9 +4,8 @@ Drive graphical apps from a script or an AI agent: see what is on the screen and
 click and type into it. For terminal programs, see
 [lmtui](https://github.com/lmctl-ai/lmtui) (formerly tuiauto).
 
-- **Closed source.** This repository holds the documentation and the release builds
-  only; the source code is not published.
-- **Free preview.** Public use is free while lmgui is in preview.
+- **Proprietary, free preview; see [LICENSE](LICENSE).** Closed source: this
+  repository holds the documentation and the release builds only.
 - **Releases:** <https://github.com/lmctl-ai/lmgui/releases> (the latest:
   <https://github.com/lmctl-ai/lmgui/releases/latest>).
 
@@ -44,3 +43,7 @@ $ sha256sum --ignore-missing -c SHA256SUMS
 ```
 
 `lmctl terminal` installs it this way when it is missing.
+
+## License
+
+Proprietary, free preview; see [LICENSE](LICENSE).
